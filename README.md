@@ -109,7 +109,7 @@ FZ35 电子负载维修项目：原单片机损坏，改用 **Nuvoton N76E003AT2
 2. 编译（F7），生成 `Objects/FZ35.hex`
 3. 通过 Nu-Link 下载到 N76E003AT20
 
-> `Objects/`、`Listings/`、`*.hex`、`*.uvopt`、`*.uvgui.*` 等编译/界面产物已在 `.gitignore` 中排除，不入库。
+> 仓库中 [release/FZ35.hex](release/FZ35.hex) 为编译好的现成固件，可直接烧录；`Objects/`、`Listings/`、`*.uvopt`、`*.uvgui.*` 等编译/界面产物已在 `.gitignore` 中排除，不入库。
 
 ## 串口
 

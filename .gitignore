@@ -19,3 +19,6 @@ build_log.txt
 *.plg
 *.map
 ~$*
+
+# prebuilt firmware kept in release/
+!release/FZ35.hex
