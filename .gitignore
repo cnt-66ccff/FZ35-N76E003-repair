@@ -1,0 +1,21 @@
+# Keil build outputs
+Objects/
+Listings/
+build_log.txt
+*.hex
+*.bin
+*.obj
+*.lst
+*.m51
+*.lnp
+*.build_log.htm
+*.uvgui.*
+*.uvopt
+*.bak
+*.__i
+*.iex
+*.sbr
+*.abs
+*.plg
+*.map
+~$*
